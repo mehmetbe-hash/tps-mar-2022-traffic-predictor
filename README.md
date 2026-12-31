@@ -30,3 +30,11 @@ Following the catalog methodology—default model configurations, `pd.get_dummie
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
+
+## Links
+
+* **Streamlit App:** https://tps-mar-2022-traffic-predictor.streamlit.app/
+* **Hugging Face Space:** https://huggingface.co/spaces/Memolarousse/tps-mar-2022-traffic-predictor
+* **GitHub Repository:** https://github.com/mehmetbe-hash/tps-mar-2022-traffic-predictor
+* **Kaggle Submissions:** https://www.kaggle.com/competitions/tabular-playground-series-mar-2022/submissions
+
